@@ -70,5 +70,7 @@ Discussions and the [giscus app](https://github.com/apps/giscus) both have to st
 ## Local Testing
 
 ```bash
-docsify serve docs
+just docs
 ```
+
+Bare `just` lists every recipe, and `just check` verifies the tools they need.
